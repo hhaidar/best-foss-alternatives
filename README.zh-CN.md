@@ -180,6 +180,7 @@
 - [Jellyfin](https://jellyfin.org/) ⭐
 - [Kodi](https://kodi.tv/)
 - [Plex](https://www.plex.tv/) ⭐ - NOS
+- [Pley](https://pley.media/)
 - [Stremio](https://www.stremio.com/)
 - [Universal Media Server](https://www.universalmediaserver.com/)
 
